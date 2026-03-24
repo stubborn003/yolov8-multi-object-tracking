@@ -269,25 +269,11 @@ polygon_points1 = np.array([[120, 470], [1731, 428], [1918, 133], [1918, 0], [13
 - `DatabaseUtils`类: 数据库操作扩展
 - `tracking_utils`模块: 跟踪算法改进
 
-## 🤝 贡献指南
-
-欢迎提交Issue和Pull Request来改进项目！
-
-### 开发规范
-- 遵循PEP 8代码规范
-- 添加适当的注释和文档
-- 确保向后兼容性
-- 提交前进行充分测试
-
-## 📄 许可证
-
-本项目采用MIT许可证，详见LICENSE文件。
-
 ## 📞 联系我们
 
 如有问题或建议，请联系开发团队：
-- 邮箱: dev-team@example.com
-- 项目地址: https://github.com/your-repo/traffic-detection-system
+- 邮箱: 1264672117@qq.com
+- 项目地址: https://github.com/stubborn003/yolov8-multi-object-tracking
 
 ---
 
